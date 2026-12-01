@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.8](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.7...v1.3.8) (2026-12-01)
+
+### Bug Fixes
+
+* let a script that loads the client exit on its own ([a4f14f6](https://github.com/KennethWKZ/disposable-email-domains/commit/a4f14f6cb194ca70b973ca4c36f866ee1cdde39a))
+
 ## [1.3.7](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.6...v1.3.7) (2026-11-08)
 
 ## [1.3.6](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.5...v1.3.6) (2026-07-11)
