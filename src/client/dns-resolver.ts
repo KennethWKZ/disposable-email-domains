@@ -82,7 +82,8 @@ export class DnsResolver {
     }
 
     // Periodic cache cleanup
-    setInterval(() => this.cleanupCache(), 60000); // Every minute
+    // unref: cleanup alone must not keep a script that loads the client from exiting
+    setInterval(() => this.cleanupCache(), 60000).unref(); // Every minute
   }
 
   /**

@@ -49,7 +49,8 @@ export class SmtpValidator {
 
     // Periodic cache cleanup
     if (this.enableCaching) {
-      setInterval(() => this.cleanupCache(), 120000); // Every 2 minutes
+      // unref: cleanup alone must not keep a script that loads the client from exiting
+      setInterval(() => this.cleanupCache(), 120000).unref(); // Every 2 minutes
     }
   }
 

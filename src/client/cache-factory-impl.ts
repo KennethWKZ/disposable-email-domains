@@ -43,6 +43,8 @@ export class MemoryCache implements IEventDrivenCache {
       this.cleanupInterval = setInterval(() => {
         this.cleanup();
       }, config.cleanupInterval);
+      // unref: cleanup alone must not keep a script that loads the client from exiting
+      this.cleanupInterval.unref();
       debug("Cleanup interval set to %d ms", config.cleanupInterval);
     }
   }
