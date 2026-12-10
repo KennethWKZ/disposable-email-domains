@@ -1,6 +1,7 @@
 name: 🏷️ Auto Release
 
-# Runs on every push to master (e.g. domain-sync merges, config changes).
+# Runs on every push to master (config changes) and after each successful Auto Sync run: the sync
+# merges its PR with the default GITHUB_TOKEN, whose push doesn't start this workflow (see below).
 # release-it bumps the version, commits, tags, pushes, and creates a GitHub
 # release. The tag push (via PAT) then triggers publish-npm.yml, which publishes
 # to npm using trusted publishing (OIDC) — no npm token anywhere.
@@ -17,6 +18,10 @@ name: 🏷️ Auto Release
 
 on:
   push:
+    branches: [master]
+  workflow_run:
+    workflows: ["🔄 Auto Sync Disposable Email Domains"]
+    types: [completed]
     branches: [master]
   workflow_dispatch:
 
@@ -36,8 +41,10 @@ jobs:
     name: 🏷️ Release
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    # Always run on push/dispatch (workflow_run not used as a trigger anymore).
-    if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' }}
+    # After a sync only when it succeeded; with no merge since the last tag the check below skips the release.
+    if: >-
+      ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' ||
+          (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') }}
 
     steps:
       - name: 📥 Checkout
