@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.9](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.8...v1.3.9) (2026-12-10)
+
+### Continuous Integration
+
+* monthly keepalive re-enables the scheduled sync ([9c2db19](https://github.com/KennethWKZ/disposable-email-domains/commit/9c2db1950c1371ea094d58cc61ce0c3b1ef8c51e))
+
 ## [1.3.8](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.7...v1.3.8) (2026-12-01)
 
 ### Bug Fixes
