@@ -1,0 +1,29 @@
+name: 🫀 Keep scheduled workflows alive
+
+# GitHub stops scheduled workflows in a public repo after 60 days without repository activity, and the
+# sync bot's own commits don't count. Re-enabling them monthly through the API keeps the schedule registered.
+on:
+  schedule:
+    - cron: '17 3 1 * *'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 5
+    steps:
+      - name: Re-enable the scheduled workflows
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          for wf in auto-sync.yml keepalive.yml; do
+            gh api -X PUT "repos/$REPO/actions/workflows/$wf/enable"
+            state=$(gh api "repos/$REPO/actions/workflows/$wf" --jq .state)
+            echo "$wf: $state"
+            [ "$state" = active ]
+          done
