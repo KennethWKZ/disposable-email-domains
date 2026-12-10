@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.11](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.10...v1.3.11) (2026-12-10)
+
+### Continuous Integration
+
+* auto-release after each successful auto-sync [skip ci] ([1efd656](https://github.com/KennethWKZ/disposable-email-domains/commit/1efd6568031b01728c6211b414caf67a85815e73))
+
 ## [1.3.10](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.9...v1.3.10) (2026-12-10)
 
 ## [1.3.9](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.8...v1.3.9) (2026-12-10)
