@@ -1,5 +1,7 @@
 # Changelog
 
+## [1.3.15](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.14...v1.3.15) (2026-12-12)
+
 ## [1.3.14](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.13...v1.3.14) (2026-12-12)
 
 ### Bug Fixes
