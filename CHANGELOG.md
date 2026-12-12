@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.14](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.13...v1.3.14) (2026-12-12)
+
+### Bug Fixes
+
+* **sources:** drop freemail, add a provider allowlist applied last ([adb1cfc](https://github.com/KennethWKZ/disposable-email-domains/commit/adb1cfc53e46d7f92f0f6b9e7093c7144c5b5e6d))
+
 ## [1.3.13](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.12...v1.3.13) (2026-12-11)
 
 ## [1.3.12](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.11...v1.3.12) (2026-12-10)
