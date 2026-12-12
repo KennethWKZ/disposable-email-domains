@@ -32,6 +32,7 @@ export interface SyncStats {
   duplicates: number;
   newDomains: number;
   removedDomains: number;
+  allowlistedDomains: number;
   processingTime: number;
   lastSyncTimestamp: string;
   repositoryStats: Map<string, RepositoryStats>;
@@ -60,6 +61,7 @@ export interface SyncOptions {
   concurrency?: number;
   timeout?: number;
   retries?: number;
+  allowlist?: ReadonlySet<string>;
 }
 
 export interface SyncResult {

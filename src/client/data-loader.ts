@@ -1,5 +1,6 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "fs";
 import { debug as createDebugger } from "debug";
+import { isAllowlisted } from "./provider-allowlist";
 
 const debug = createDebugger("disposable-email:data-loader");
 
@@ -63,13 +64,23 @@ export class DataLoader {
 
       // Populate and validate domains set
       const domainsSet = new Set<string>();
+      let allowlisted = 0;
       domains.forEach((domain) => {
-        if (this.isValidDomain(domain)) {
-          domainsSet.add(domain.toLowerCase());
+        if (!this.isValidDomain(domain)) {
+          return;
         }
+        if (isAllowlisted(domain)) {
+          allowlisted++;
+          return;
+        }
+        domainsSet.add(domain.toLowerCase());
       });
 
-      debug("Loaded %d valid disposable domains", domainsSet.size);
+      debug(
+        "Loaded %d valid disposable domains (%d allowlisted providers skipped)",
+        domainsSet.size,
+        allowlisted,
+      );
       return domainsSet;
     } catch (error) {
       debug("Failed to load disposable domains: %o", error);

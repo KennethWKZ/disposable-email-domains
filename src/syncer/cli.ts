@@ -176,6 +176,7 @@ class CLI {
     console.log(`   • Total domains: ${stats.uniqueDomains.toLocaleString()}`);
     console.log(`   • New domains: ${stats.newDomains.toLocaleString()}`);
     console.log(`   • Removed domains: ${stats.removedDomains.toLocaleString()}`);
+    console.log(`   • Allowlisted providers removed: ${stats.allowlistedDomains.toLocaleString()}`);
     console.log(`   • Processing time: ${(stats.processingTime / 1000).toFixed(2)}s`);
     console.log(
       `   • Success rate: ${((stats.successfulDownloads / stats.totalRepositories) * 100).toFixed(1)}%`,

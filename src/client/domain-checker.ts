@@ -1,6 +1,7 @@
 import { debug as createDebugger } from "debug";
 import type { TrieIndex } from "./trie-index";
 import type { BloomFilter } from "./bloom-filter";
+import { isAllowlisted } from "./provider-allowlist";
 
 const debug = createDebugger("disposable-email:domain-checker");
 
@@ -36,6 +37,10 @@ export class DomainChecker {
    * Check if domain is in allowlist with caching
    */
   checkAllowlist(domain: string): boolean {
+    if (isAllowlisted(domain)) {
+      return true;
+    }
+
     // Direct lookup
     if (this.allowlistSet.has(domain) || this.trustedDomainsSet.has(domain)) {
       return true;

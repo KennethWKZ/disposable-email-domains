@@ -1,7 +1,26 @@
 import { defineConfig } from "vitest/config";
+import { readFileSync } from "node:fs";
 import * as path from "node:path";
 
 export default defineConfig({
+  resolve: {
+    alias: {
+      "@root": path.resolve(__dirname, "./src"),
+      "@configs": path.resolve(__dirname, "./configs"),
+    },
+  },
+  plugins: [
+    {
+      // Bun and bunup import .txt files as strings; give Vite the same behaviour.
+      name: "text-loader",
+      enforce: "pre",
+      load(id) {
+        if (id.endsWith(".txt")) {
+          return `export default ${JSON.stringify(readFileSync(id, "utf-8"))};`;
+        }
+      },
+    },
+  ],
   test: {
     server: {
       sourcemap: "inline",
