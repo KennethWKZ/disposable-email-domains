@@ -2,7 +2,7 @@
   {
     "name": "client",
     "path": ["dist/client/index.js", "dist/client/index.d.ts"],
-    "limit": "90 kB",
+    "limit": "98 kB",
     "brotli": false,
     "gzip": false
   }

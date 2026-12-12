@@ -107,14 +107,6 @@ repositories:
     description: "Cross-platform temporary email detection with 20+ language support"
     priority: 1
 
-  - name: "Freemail Service Providers Database"
-    url: "https://github.com/willwhite/freemail"
-    type: "git"
-    blocklist_files:
-      - "/refs/heads/master/data/free.txt"
-    description: "free email providers list including disposable services"
-    priority: 7
-
   - name: "Sublime Security Threat Intelligence"
     url: "https://github.com/sublime-security/static-files"
     type: "git"
@@ -144,6 +136,6 @@ repositories:
 metadata:
   version: "1.2.0"
   last_updated: "2025-09-24"
-  total_sources: 15
+  total_sources: 14
   description: "disposable email domains configuration with prioritized sources"
   maintainer: "Ali Torki <ali_4286@live.com>"

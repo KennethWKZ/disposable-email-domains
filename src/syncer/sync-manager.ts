@@ -8,6 +8,7 @@ import type {
   SyncOptions,
   SyncResult,
 } from "./types";
+import { PROVIDER_ALLOWLIST, isAllowlisted } from "../client/provider-allowlist";
 
 /**
  * DisposableEmailSyncManager - A manager for downloading and synchronizing
@@ -33,6 +34,7 @@ export class DisposableEmailSyncManager {
       concurrency: options.concurrency ?? 5,
       timeout: options.timeout ?? 30000,
       retries: options.retries ?? 3,
+      allowlist: options.allowlist ?? PROVIDER_ALLOWLIST,
     };
   }
 
@@ -53,6 +55,9 @@ export class DisposableEmailSyncManager {
 
       // Process results and update stats
       this.processDownloadResults(downloadResults, stats);
+
+      // Must stay the last change to the merged set: configs/allowlist.txt
+      stats.allowlistedDomains = this.removeAllowlistedDomains();
 
       // Calculate final statistics
       this.calculateFinalStats(stats, startTime);
@@ -337,6 +342,20 @@ export class DisposableEmailSyncManager {
   }
 
   /**
+   * Removes allowlisted providers and their subdomains from the merged collection
+   */
+  private removeAllowlistedDomains(): number {
+    let removed = 0;
+    for (const domain of Array.from(this.domains.keys())) {
+      if (isAllowlisted(domain, this.syncOptions.allowlist)) {
+        this.domains.delete(domain);
+        removed++;
+      }
+    }
+    return removed;
+  }
+
+  /**
    * Loads previous domain list for comparison
    */
   private async loadPreviousDomains(): Promise<void> {
@@ -482,6 +501,7 @@ export class DisposableEmailSyncManager {
 - **New Domains**: ${stats.newDomains.toLocaleString()}
 - **Removed Domains**: ${stats.removedDomains.toLocaleString()}
 - **Duplicate Entries Found**: ${stats.duplicates.toLocaleString()}
+- **Allowlisted Providers Removed**: ${stats.allowlistedDomains.toLocaleString()}
 
 ## Repository Details
 
@@ -556,6 +576,7 @@ ${repo.error ? `- **Error**: ${repo.error}` : ""}
       duplicates: 0,
       newDomains: 0,
       removedDomains: 0,
+      allowlistedDomains: 0,
       processingTime: 0,
       lastSyncTimestamp: "",
       repositoryStats: new Map(),
