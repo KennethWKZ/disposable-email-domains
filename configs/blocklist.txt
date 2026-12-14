@@ -1,0 +1,43 @@
+# Own blocklist: domains this project blocks whether or not any source lists them.
+#
+# The sync adds these to data/domains.txt after every source in configs/repositories.yaml
+# is merged and before configs/allowlist.txt is applied, so the allowlist still wins.
+# List the root only: the client checks parent domains, so a root covers every subdomain.
+#
+# Add a domain here when anyone can get a working mail host under it for free and at once,
+# without signing up with a mail provider. Sources tend to list single subdomains of these
+# services, which never keeps up because the subdomains are unlimited.
+
+# Wildcard DNS that maps an IP written in the name (1.2.3.4.sslip.io resolves to 1.2.3.4),
+# so mail to any address under it reaches a server the sender picks. Checked live 2026-12-14.
+sslip.io
+nip.io
+traefik.me
+backname.io
+
+# Retired wildcard IP DNS: no longer resolves (checked 2026-12-14), kept so old addresses stay refused.
+xip.io
+
+# Names that always resolve to 127.0.0.1: no mailbox can exist under them.
+localtest.me
+lvh.me
+local.gd
+localho.st
+lacolhost.com
+vcap.me
+
+# Free dynamic DNS: anyone can point a name under these at their own server in minutes.
+duckdns.org
+dedyn.io
+ddns.net
+dynu.net
+freeddns.org
+dynv6.net
+ipv64.net
+no-ip.org
+no-ip.biz
+no-ip.info
+hopto.org
+zapto.org
+sytes.net
+mooo.com

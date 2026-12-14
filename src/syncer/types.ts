@@ -62,6 +62,7 @@ export interface SyncOptions {
   timeout?: number;
   retries?: number;
   allowlist?: ReadonlySet<string>;
+  blocklist?: ReadonlySet<string>;
 }
 
 export interface SyncResult {

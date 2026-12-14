@@ -163,4 +163,27 @@ describe("client with a stale domains file", () => {
       expect(disposable.isDisposable).toBe(true);
     },
   );
+
+  it.each(["hash", "trie", "bloom", "hybrid"] as const)(
+    "flags every subdomain of a listed root (%s index)",
+    async (indexingStrategy) => {
+      const checker = new DisposableEmailChecker({
+        localDataPath: dataPath,
+        allowlistPath: join(dir, "missing-allowlist.txt"),
+        blacklistPath: join(dir, "missing-blacklist.txt"),
+        trustedDomains: [],
+        indexingStrategy,
+        enableCaching: false,
+      });
+
+      for (const domain of ["x.mailinator.com", "a.192.0.2.1.mailinator.com"]) {
+        const result = await checker.checkEmail(`someone@${domain}`);
+        expect(result.isDisposable, domain).toBe(true);
+      }
+      for (const domain of ["notmailinator.com", "mailinator.com.example"]) {
+        const result = await checker.checkEmail(`someone@${domain}`);
+        expect(result.isDisposable, domain).toBe(false);
+      }
+    },
+  );
 });

@@ -146,7 +146,7 @@ export class DomainChecker {
     source?: string;
   }> {
     // Bloom filter quick check (if available) - eliminate definite non-matches
-    if (this.bloomFilter && !this.bloomFilter.contains(domain)) {
+    if (this.bloomFilter && this.bloomRulesOut(domain)) {
       return { isMatch: false, matchType: "exact", confidence: 0 };
     }
 
@@ -167,6 +167,27 @@ export class DomainChecker {
       default:
         return this.checkWithHash(domain);
     }
+  }
+
+  /**
+   * True only when the bloom filter holds neither the domain nor, with subdomain checking on, any parent of it.
+   * The filter holds listed domains only, so a subdomain of a listed root always misses on its own name.
+   */
+  private bloomRulesOut(domain: string): boolean {
+    if (this.bloomFilter!.contains(domain)) {
+      return false;
+    }
+    if (!this.enableSubdomainChecking) {
+      return true;
+    }
+    let dotIndex = domain.indexOf(DOMAIN_SEPARATOR);
+    while (dotIndex !== -1) {
+      if (this.bloomFilter!.contains(domain.slice(dotIndex + 1))) {
+        return false;
+      }
+      dotIndex = domain.indexOf(DOMAIN_SEPARATOR, dotIndex + 1);
+    }
+    return true;
   }
 
   private checkWithTrie(domain: string): {

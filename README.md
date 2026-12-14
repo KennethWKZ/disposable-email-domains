@@ -19,6 +19,7 @@
 
 - **🎯 150K+ Disposable Domains** - Real-time updates from 14 sources
 - **✅ Provider Allowlist** - Real providers, privacy relays and university mail in [`configs/allowlist.txt`](configs/allowlist.txt) (Gmail, Outlook, Yahoo, iCloud, Proton, QQ, Sign in with Apple, DuckDuckGo, edu.my, ...) are never flagged, whatever a source lists
+- **🚫 Own Blocklist** - Wildcard and dynamic DNS roots in [`configs/blocklist.txt`](configs/blocklist.txt) (sslip.io, nip.io, traefik.me, duckdns.org, dedyn.io, ...) are always flagged, subdomains included, because anyone can get a mail host under them for free (this also blocks the few people who self-host real mail on a dynamic DNS name); the allowlist still wins
 - **⚡ High Performance** - Advanced caching, Trie indexing, Bloom filters
 - **🔧 TypeScript-First** - Fully typed with strict type definitions
 - **🛡️ Advanced Validation** - Format, MX records, SPF, DMARC, SMTP deliverability

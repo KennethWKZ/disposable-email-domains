@@ -8,7 +8,15 @@ import type {
   SyncOptions,
   SyncResult,
 } from "./types";
-import { PROVIDER_ALLOWLIST, isAllowlisted } from "../client/provider-allowlist";
+import { PROVIDER_ALLOWLIST, isAllowlisted, parseDomainList } from "../client/provider-allowlist";
+import blocklistText from "../../configs/blocklist.txt" with { type: "text" };
+
+export const OWN_BLOCKLIST_SOURCE = "configs/blocklist.txt";
+
+/**
+ * Domains this project blocks whatever the sources say (configs/blocklist.txt, inlined at build time).
+ */
+export const OWN_BLOCKLIST: ReadonlySet<string> = parseDomainList(blocklistText);
 
 /**
  * DisposableEmailSyncManager - A manager for downloading and synchronizing
@@ -35,6 +43,7 @@ export class DisposableEmailSyncManager {
       timeout: options.timeout ?? 30000,
       retries: options.retries ?? 3,
       allowlist: options.allowlist ?? PROVIDER_ALLOWLIST,
+      blocklist: options.blocklist ?? OWN_BLOCKLIST,
     };
   }
 
@@ -55,6 +64,10 @@ export class DisposableEmailSyncManager {
 
       // Process results and update stats
       this.processDownloadResults(downloadResults, stats);
+
+      for (const domain of this.syncOptions.blocklist) {
+        this.addDomain(domain, OWN_BLOCKLIST_SOURCE);
+      }
 
       // Must stay the last change to the merged set: configs/allowlist.txt
       stats.allowlistedDomains = this.removeAllowlistedDomains();
