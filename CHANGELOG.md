@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.4.0](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.16...v1.4.0) (2026-12-14)
+
+### Features
+
+* **sync:** own blocklist for wildcard and dynamic DNS roots ([a1ddc76](https://github.com/KennethWKZ/disposable-email-domains/commit/a1ddc765fbdb251019a8e3c2795c12c7b98a619b))
+
 ## [1.3.16](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.15...v1.3.16) (2026-12-13)
 
 ## [1.3.15](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.14...v1.3.15) (2026-12-12)
