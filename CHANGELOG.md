@@ -1,5 +1,7 @@
 # Changelog
 
+## [1.4.1](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.4.0...v1.4.1) (2026-12-15)
+
 ## [1.4.0](https://github.com/KennethWKZ/disposable-email-domains/compare/v1.3.16...v1.4.0) (2026-12-14)
 
 ### Features
