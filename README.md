@@ -30,7 +30,7 @@
 <!-- START STATS -->
 ## 📊 Current Statistics
 
-> **Last Updated**: December 16, 2026 at 05:02 PM UTC | **Next Sync**: Automated twice daily (6 AM & 6 PM UTC)
+> **Last Updated**: December 16, 2026 at 11:58 PM UTC | **Next Sync**: Automated twice daily (6 AM & 6 PM UTC)
 > 📋 **[View Detailed Report](data/report.md)** | Last sync analysis and insights
 
 <div align="center">
@@ -39,13 +39,13 @@
 
 | 📧 **Total Domains** | 🆕 **Recent Additions** | 🗑️ **Recent Removals** | 📈 **Growth Rate** |
 |:---:|:---:|:---:|:---:|
-| **153,928** | **74** | **55** | **+0.01%** |
+| **153,928** | **0** | **0** | **0.00%** |
 
 ### ⚡ Performance Metrics
 
 | 🚀 **Sync Time** | ✅ **Success Rate** | 📦 **File Size** | 🔄 **Deduplication** |
 |:---:|:---:|:---:|:---:|
-| **1.24s** | **100.0%** | **2.4 MB** | **254,246 removed** |
+| **0.68s** | **100.0%** | **2.4 MB** | **254,246 removed** |
 
 </div>
 
@@ -53,16 +53,16 @@
 
 | Repository | Domains | Success | Performance |
 |------------|---------|---------|-------------|
-| [kslr/disposable-email-domains](https://github.com/kslr/disposable-email-domains) | 150,639 | ✅ | 0.72s (2.3 MB) |
-| [disposable/disposable-email-domains](https://github.com/disposable/disposable-email-domains) | 111,975 | ✅ | 0.35s (1.7 MB) |
-| [FGRibreau/mailchecker](https://github.com/FGRibreau/mailchecker) | 57,705 | ✅ | 0.19s (864.3 KB) |
-| [wesbos/burner-email-providers](https://github.com/wesbos/burner-email-providers) | 27,277 | ✅ | 0.23s (388.0 KB) |
-| [groundcat/disposable-email-domain-list](https://github.com/groundcat/disposable-email-domain-list) | 22,012 | ✅ | 0.26s (389.7 KB) |
+| [kslr/disposable-email-domains](https://github.com/kslr/disposable-email-domains) | 150,639 | ✅ | 0.30s (2.3 MB) |
+| [disposable/disposable-email-domains](https://github.com/disposable/disposable-email-domains) | 111,975 | ✅ | 0.30s (1.7 MB) |
+| [FGRibreau/mailchecker](https://github.com/FGRibreau/mailchecker) | 57,705 | ✅ | 0.20s (864.3 KB) |
+| [wesbos/burner-email-providers](https://github.com/wesbos/burner-email-providers) | 27,277 | ✅ | 0.15s (388.0 KB) |
+| [groundcat/disposable-email-domain-list](https://github.com/groundcat/disposable-email-domain-list) | 22,012 | ✅ | 0.13s (389.7 KB) |
 | [disposable-email-domains/disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains) | 11,752 | ✅ | 0.04s (168.1 KB) |
-| [7c/fakefilter](https://github.com/7c/fakefilter) | 10,588 | ✅ | 0.12s (144.9 KB) |
-| [sublime-security/static-files](https://github.com/sublime-security/static-files) | 10,524 | ✅ | 0.44s (144.0 KB) |
-| [eser/sanitizer-svc](https://github.com/eser/sanitizer-svc) | 3,855 | ✅ | 0.20s (48.9 KB) |
-| [unkn0w/disposable-email-domain-list](https://github.com/unkn0w/disposable-email-domain-list) | 3,616 | ✅ | 0.21s (45.8 KB) |
+| [7c/fakefilter](https://github.com/7c/fakefilter) | 10,588 | ✅ | 0.07s (144.9 KB) |
+| [sublime-security/static-files](https://github.com/sublime-security/static-files) | 10,524 | ✅ | 0.11s (144.0 KB) |
+| [eser/sanitizer-svc](https://github.com/eser/sanitizer-svc) | 3,855 | ✅ | 0.12s (48.9 KB) |
+| [unkn0w/disposable-email-domain-list](https://github.com/unkn0w/disposable-email-domain-list) | 3,616 | ✅ | 0.06s (45.8 KB) |
 
 <details>
 <summary>📈 <strong>Detailed Metrics</strong></summary>
@@ -71,8 +71,8 @@
 - **Total Sources**: 14 repositories monitored
 - **Active Sources**: 14 successfully synchronized
 - **Failed Sources**: 0 temporary failures
-- **Processing Efficiency**: 123736 domains/second
-- **Average Download Time**: 0.25s per repository
+- **Processing Efficiency**: 226032 domains/second
+- **Average Download Time**: 0.14s per repository
 - **Total Data Processed**: 6.2 MB
 
 #### 🎯 Quality Metrics
