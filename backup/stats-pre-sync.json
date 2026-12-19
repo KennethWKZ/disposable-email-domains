@@ -5,87 +5,87 @@
   "totalDomains": 154737,
   "uniqueDomains": 154737,
   "duplicates": 254171,
-  "newDomains": 805,
+  "newDomains": 0,
   "removedDomains": 0,
   "allowlistedDomains": 339,
-  "processingTime": 728,
-  "lastSyncTimestamp": "2026-12-18T12:30:51.546Z",
+  "processingTime": 901,
+  "lastSyncTimestamp": "2026-12-18T21:52:14.965Z",
   "repositoryStats": {
     "https://github.com/disposable-email-domains/disposable-email-domains": {
       "url": "https://github.com/disposable-email-domains/disposable-email-domains",
       "success": true,
       "domainsCount": 11752,
-      "downloadTime": 19,
+      "downloadTime": 121,
       "fileSize": 172166
     },
     "https://github.com/FGRibreau/mailchecker": {
       "url": "https://github.com/FGRibreau/mailchecker",
       "success": true,
       "domainsCount": 57705,
-      "downloadTime": 43,
+      "downloadTime": 90,
       "fileSize": 885080
     },
     "https://github.com/disposable/disposable-email-domains": {
       "url": "https://github.com/disposable/disposable-email-domains",
       "success": true,
       "domainsCount": 112688,
-      "downloadTime": 252,
+      "downloadTime": 349,
       "fileSize": 1817666
     },
     "https://github.com/7c/fakefilter": {
       "url": "https://github.com/7c/fakefilter",
       "success": true,
       "domainsCount": 10584,
-      "downloadTime": 75,
+      "downloadTime": 129,
       "fileSize": 148303
     },
     "https://github.com/wesbos/burner-email-providers": {
       "url": "https://github.com/wesbos/burner-email-providers",
       "success": true,
       "domainsCount": 27277,
-      "downloadTime": 104,
+      "downloadTime": 178,
       "fileSize": 397354
     },
     "https://github.com/sublime-security/static-files": {
       "url": "https://github.com/sublime-security/static-files",
       "success": true,
       "domainsCount": 10524,
-      "downloadTime": 84,
+      "downloadTime": 136,
       "fileSize": 147453
     },
     "https://github.com/TheDahoom/disposable-email": {
       "url": "https://github.com/TheDahoom/disposable-email",
       "success": true,
       "domainsCount": 18,
-      "downloadTime": 118,
+      "downloadTime": 144,
       "fileSize": 234
     },
     "https://github.com/groundcat/disposable-email-domain-list": {
       "url": "https://github.com/groundcat/disposable-email-domain-list",
       "success": true,
       "domainsCount": 22012,
-      "downloadTime": 128,
+      "downloadTime": 157,
       "fileSize": 399065
     },
     "https://github.com/eser/sanitizer-svc": {
       "url": "https://github.com/eser/sanitizer-svc",
       "success": true,
       "domainsCount": 3855,
-      "downloadTime": 95,
+      "downloadTime": 87,
       "fileSize": 50067
     },
     "https://github.com/jespernissen/disposable-maildomain-list": {
       "url": "https://github.com/jespernissen/disposable-maildomain-list",
       "success": true,
       "domainsCount": 973,
-      "downloadTime": 85,
+      "downloadTime": 76,
       "fileSize": 12774
     },
     "https://github.com/unkn0w/disposable-email-domain-list": {
       "url": "https://github.com/unkn0w/disposable-email-domain-list",
       "success": true,
       "domainsCount": 3616,
-      "downloadTime": 72,
+      "downloadTime": 74,
       "fileSize": 46850
     },
     "https://github.com/GeroldSetz/emailondeck.com-domains": {
@@ -99,14 +99,14 @@
       "url": "https://github.com/kslr/disposable-email-domains",
       "success": true,
       "domainsCount": 150672,
-      "downloadTime": 375,
+      "downloadTime": 442,
       "fileSize": 2428189
     },
     "https://github.com/MattKetmo/EmailChecker": {
       "url": "https://github.com/MattKetmo/EmailChecker",
       "success": true,
       "domainsCount": 2515,
-      "downloadTime": 51,
+      "downloadTime": 85,
       "fileSize": 33184
     }
   }
