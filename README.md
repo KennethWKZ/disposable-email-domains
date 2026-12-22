@@ -30,7 +30,7 @@
 <!-- START STATS -->
 ## 📊 Current Statistics
 
-> **Last Updated**: December 22, 2026 at 12:24 AM UTC | **Next Sync**: Automated twice daily (6 AM & 6 PM UTC)
+> **Last Updated**: December 22, 2026 at 01:52 PM UTC | **Next Sync**: Automated twice daily (6 AM & 6 PM UTC)
 > 📋 **[View Detailed Report](data/report.md)** | Last sync analysis and insights
 
 <div align="center">
@@ -39,13 +39,13 @@
 
 | 📧 **Total Domains** | 🆕 **Recent Additions** | 🗑️ **Recent Removals** | 📈 **Growth Rate** |
 |:---:|:---:|:---:|:---:|
-| **155,083** | **9** | **0** | **+0.01%** |
+| **155,128** | **89** | **44** | **+0.03%** |
 
 ### ⚡ Performance Metrics
 
 | 🚀 **Sync Time** | ✅ **Success Rate** | 📦 **File Size** | 🔄 **Deduplication** |
 |:---:|:---:|:---:|:---:|
-| **0.68s** | **100.0%** | **2.4 MB** | **253,931 removed** |
+| **1.09s** | **100.0%** | **2.4 MB** | **254,851 removed** |
 
 </div>
 
@@ -53,16 +53,16 @@
 
 | Repository | Domains | Success | Performance |
 |------------|---------|---------|-------------|
-| [kslr/disposable-email-domains](https://github.com/kslr/disposable-email-domains) | 151,808 | ✅ | 0.34s (2.3 MB) |
-| [disposable/disposable-email-domains](https://github.com/disposable/disposable-email-domains) | 113,140 | ✅ | 0.27s (1.7 MB) |
-| [FGRibreau/mailchecker](https://github.com/FGRibreau/mailchecker) | 57,705 | ✅ | 0.18s (864.3 KB) |
-| [wesbos/burner-email-providers](https://github.com/wesbos/burner-email-providers) | 27,277 | ✅ | 0.11s (388.0 KB) |
-| [groundcat/disposable-email-domain-list](https://github.com/groundcat/disposable-email-domain-list) | 20,535 | ✅ | 0.09s (363.5 KB) |
-| [disposable-email-domains/disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains) | 11,752 | ✅ | 0.03s (168.1 KB) |
-| [7c/fakefilter](https://github.com/7c/fakefilter) | 10,596 | ✅ | 0.02s (145.0 KB) |
-| [sublime-security/static-files](https://github.com/sublime-security/static-files) | 10,524 | ✅ | 0.08s (144.0 KB) |
-| [eser/sanitizer-svc](https://github.com/eser/sanitizer-svc) | 3,855 | ✅ | 0.11s (48.9 KB) |
-| [unkn0w/disposable-email-domain-list](https://github.com/unkn0w/disposable-email-domain-list) | 3,616 | ✅ | 0.05s (45.8 KB) |
+| [kslr/disposable-email-domains](https://github.com/kslr/disposable-email-domains) | 151,837 | ✅ | 0.56s (2.3 MB) |
+| [disposable/disposable-email-domains](https://github.com/disposable/disposable-email-domains) | 113,135 | ✅ | 0.50s (1.7 MB) |
+| [FGRibreau/mailchecker](https://github.com/FGRibreau/mailchecker) | 57,705 | ✅ | 0.34s (864.3 KB) |
+| [wesbos/burner-email-providers](https://github.com/wesbos/burner-email-providers) | 27,277 | ✅ | 0.22s (388.0 KB) |
+| [groundcat/disposable-email-domain-list](https://github.com/groundcat/disposable-email-domain-list) | 20,535 | ✅ | 0.59s (363.5 KB) |
+| [disposable-email-domains/disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains) | 12,696 | ✅ | 0.09s (182.7 KB) |
+| [7c/fakefilter](https://github.com/7c/fakefilter) | 10,596 | ✅ | 0.24s (145.0 KB) |
+| [sublime-security/static-files](https://github.com/sublime-security/static-files) | 10,524 | ✅ | 0.26s (144.0 KB) |
+| [eser/sanitizer-svc](https://github.com/eser/sanitizer-svc) | 3,855 | ✅ | 0.15s (48.9 KB) |
+| [unkn0w/disposable-email-domain-list](https://github.com/unkn0w/disposable-email-domain-list) | 3,616 | ✅ | 0.15s (45.8 KB) |
 
 <details>
 <summary>📈 <strong>Detailed Metrics</strong></summary>
@@ -71,14 +71,14 @@
 - **Total Sources**: 14 repositories monitored
 - **Active Sources**: 14 successfully synchronized
 - **Failed Sources**: 0 temporary failures
-- **Processing Efficiency**: 228399 domains/second
-- **Average Download Time**: 0.13s per repository
+- **Processing Efficiency**: 142319 domains/second
+- **Average Download Time**: 0.26s per repository
 - **Total Data Processed**: 6.3 MB
 
 #### 🎯 Quality Metrics
-- **Duplicate Detection**: 253,931 duplicates identified and removed
+- **Duplicate Detection**: 254,851 duplicates identified and removed
 - **Data Integrity**: 100.0% repository success rate
-- **Coverage Efficiency**: 37.9% unique domains retained
+- **Coverage Efficiency**: 37.8% unique domains retained
 
 </details>
 
