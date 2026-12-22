@@ -5,108 +5,108 @@
   "totalDomains": 155128,
   "uniqueDomains": 155128,
   "duplicates": 254851,
-  "newDomains": 89,
-  "removedDomains": 44,
+  "newDomains": 0,
+  "removedDomains": 0,
   "allowlistedDomains": 342,
-  "processingTime": 1090,
-  "lastSyncTimestamp": "2026-12-22T13:52:26.723Z",
+  "processingTime": 667,
+  "lastSyncTimestamp": "2026-12-22T22:57:21.153Z",
   "repositoryStats": {
     "https://github.com/disposable-email-domains/disposable-email-domains": {
       "url": "https://github.com/disposable-email-domains/disposable-email-domains",
       "success": true,
       "domainsCount": 12696,
-      "downloadTime": 94,
+      "downloadTime": 36,
       "fileSize": 187130
     },
     "https://github.com/FGRibreau/mailchecker": {
       "url": "https://github.com/FGRibreau/mailchecker",
       "success": true,
       "domainsCount": 57705,
-      "downloadTime": 345,
+      "downloadTime": 175,
       "fileSize": 885080
     },
     "https://github.com/disposable/disposable-email-domains": {
       "url": "https://github.com/disposable/disposable-email-domains",
       "success": true,
       "domainsCount": 113135,
-      "downloadTime": 502,
+      "downloadTime": 278,
       "fileSize": 1825446
     },
     "https://github.com/7c/fakefilter": {
       "url": "https://github.com/7c/fakefilter",
       "success": true,
       "domainsCount": 10596,
-      "downloadTime": 245,
+      "downloadTime": 65,
       "fileSize": 148435
     },
     "https://github.com/wesbos/burner-email-providers": {
       "url": "https://github.com/wesbos/burner-email-providers",
       "success": true,
       "domainsCount": 27277,
-      "downloadTime": 224,
+      "downloadTime": 120,
       "fileSize": 397354
     },
     "https://github.com/sublime-security/static-files": {
       "url": "https://github.com/sublime-security/static-files",
       "success": true,
       "domainsCount": 10524,
-      "downloadTime": 255,
+      "downloadTime": 101,
       "fileSize": 147453
     },
     "https://github.com/TheDahoom/disposable-email": {
       "url": "https://github.com/TheDahoom/disposable-email",
       "success": true,
       "domainsCount": 18,
-      "downloadTime": 170,
+      "downloadTime": 85,
       "fileSize": 234
     },
     "https://github.com/groundcat/disposable-email-domain-list": {
       "url": "https://github.com/groundcat/disposable-email-domain-list",
       "success": true,
       "domainsCount": 20535,
-      "downloadTime": 593,
+      "downloadTime": 139,
       "fileSize": 372222
     },
     "https://github.com/eser/sanitizer-svc": {
       "url": "https://github.com/eser/sanitizer-svc",
       "success": true,
       "domainsCount": 3855,
-      "downloadTime": 152,
+      "downloadTime": 57,
       "fileSize": 50067
     },
     "https://github.com/jespernissen/disposable-maildomain-list": {
       "url": "https://github.com/jespernissen/disposable-maildomain-list",
       "success": true,
       "domainsCount": 972,
-      "downloadTime": 120,
+      "downloadTime": 81,
       "fileSize": 12766
     },
     "https://github.com/unkn0w/disposable-email-domain-list": {
       "url": "https://github.com/unkn0w/disposable-email-domain-list",
       "success": true,
       "domainsCount": 3616,
-      "downloadTime": 148,
+      "downloadTime": 127,
       "fileSize": 46850
     },
     "https://github.com/GeroldSetz/emailondeck.com-domains": {
       "url": "https://github.com/GeroldSetz/emailondeck.com-domains",
       "success": true,
       "domainsCount": 1121,
-      "downloadTime": 141,
+      "downloadTime": 52,
       "fileSize": 15722
     },
     "https://github.com/kslr/disposable-email-domains": {
       "url": "https://github.com/kslr/disposable-email-domains",
       "success": true,
       "domainsCount": 151837,
-      "downloadTime": 564,
+      "downloadTime": 311,
       "fileSize": 2448367
     },
     "https://github.com/MattKetmo/EmailChecker": {
       "url": "https://github.com/MattKetmo/EmailChecker",
       "success": true,
       "domainsCount": 2515,
-      "downloadTime": 132,
+      "downloadTime": 104,
       "fileSize": 33184
     }
   }
