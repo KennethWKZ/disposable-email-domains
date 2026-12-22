@@ -1,8 +1,8 @@
 # Disposable Email Domains Sync Report
 
 ## Summary
-- **Last Sync**: 2026-12-22T13:52:26.723Z
-- **Processing Time**: 1.09s
+- **Last Sync**: 2026-12-22T22:57:21.153Z
+- **Processing Time**: 0.67s
 - **Total Repositories**: 14
 - **Successful Downloads**: 14
 - **Failed Downloads**: 0
@@ -10,8 +10,8 @@
 
 ## Domain Statistics
 - **Total Unique Domains**: 155,128
-- **New Domains**: 89
-- **Removed Domains**: 44
+- **New Domains**: 0
+- **Removed Domains**: 0
 - **Duplicate Entries Found**: 254,851
 - **Allowlisted Providers Removed**: 342
 
@@ -21,7 +21,7 @@
 ### https://github.com/disposable-email-domains/disposable-email-domains
 - **Status**: ✅ Success
 - **Domains**: 12,696
-- **Download Time**: 94ms
+- **Download Time**: 36ms
 - **File Size**: 187,130 bytes
 
 
@@ -29,7 +29,7 @@
 ### https://github.com/FGRibreau/mailchecker
 - **Status**: ✅ Success
 - **Domains**: 57,705
-- **Download Time**: 345ms
+- **Download Time**: 175ms
 - **File Size**: 885,080 bytes
 
 
@@ -37,7 +37,7 @@
 ### https://github.com/disposable/disposable-email-domains
 - **Status**: ✅ Success
 - **Domains**: 113,135
-- **Download Time**: 502ms
+- **Download Time**: 278ms
 - **File Size**: 1,825,446 bytes
 
 
@@ -45,7 +45,7 @@
 ### https://github.com/7c/fakefilter
 - **Status**: ✅ Success
 - **Domains**: 10,596
-- **Download Time**: 245ms
+- **Download Time**: 65ms
 - **File Size**: 148,435 bytes
 
 
@@ -53,7 +53,7 @@
 ### https://github.com/wesbos/burner-email-providers
 - **Status**: ✅ Success
 - **Domains**: 27,277
-- **Download Time**: 224ms
+- **Download Time**: 120ms
 - **File Size**: 397,354 bytes
 
 
@@ -61,7 +61,7 @@
 ### https://github.com/sublime-security/static-files
 - **Status**: ✅ Success
 - **Domains**: 10,524
-- **Download Time**: 255ms
+- **Download Time**: 101ms
 - **File Size**: 147,453 bytes
 
 
@@ -69,7 +69,7 @@
 ### https://github.com/TheDahoom/disposable-email
 - **Status**: ✅ Success
 - **Domains**: 18
-- **Download Time**: 170ms
+- **Download Time**: 85ms
 - **File Size**: 234 bytes
 
 
@@ -77,7 +77,7 @@
 ### https://github.com/groundcat/disposable-email-domain-list
 - **Status**: ✅ Success
 - **Domains**: 20,535
-- **Download Time**: 593ms
+- **Download Time**: 139ms
 - **File Size**: 372,222 bytes
 
 
@@ -85,7 +85,7 @@
 ### https://github.com/eser/sanitizer-svc
 - **Status**: ✅ Success
 - **Domains**: 3,855
-- **Download Time**: 152ms
+- **Download Time**: 57ms
 - **File Size**: 50,067 bytes
 
 
@@ -93,7 +93,7 @@
 ### https://github.com/jespernissen/disposable-maildomain-list
 - **Status**: ✅ Success
 - **Domains**: 972
-- **Download Time**: 120ms
+- **Download Time**: 81ms
 - **File Size**: 12,766 bytes
 
 
@@ -101,7 +101,7 @@
 ### https://github.com/unkn0w/disposable-email-domain-list
 - **Status**: ✅ Success
 - **Domains**: 3,616
-- **Download Time**: 148ms
+- **Download Time**: 127ms
 - **File Size**: 46,850 bytes
 
 
@@ -109,7 +109,7 @@
 ### https://github.com/GeroldSetz/emailondeck.com-domains
 - **Status**: ✅ Success
 - **Domains**: 1,121
-- **Download Time**: 141ms
+- **Download Time**: 52ms
 - **File Size**: 15,722 bytes
 
 
@@ -117,7 +117,7 @@
 ### https://github.com/kslr/disposable-email-domains
 - **Status**: ✅ Success
 - **Domains**: 151,837
-- **Download Time**: 564ms
+- **Download Time**: 311ms
 - **File Size**: 2,448,367 bytes
 
 
@@ -125,7 +125,7 @@
 ### https://github.com/MattKetmo/EmailChecker
 - **Status**: ✅ Success
 - **Domains**: 2,515
-- **Download Time**: 132ms
+- **Download Time**: 104ms
 - **File Size**: 33,184 bytes
 
 
